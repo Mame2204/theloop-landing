@@ -441,7 +441,8 @@
         alt: "Dîner de Noël à L'Avenue Restaurant"
       },
       {
-        title: "Patio Live Session — Spécial Noël avec Soul by TH",
+        title: "Patio Live Session — Spécial Noël",
+        artist: "Soul by TH",
         venue: "Le Patio",
         datetime: "Ven. 25 déc. · 19h",
         image: "assets/photos/events/affiche-patio-noel.jpg",
@@ -533,10 +534,15 @@
       var root = document.getElementById("weekend-events");
       if (!root) return;
       root.innerHTML = WEEKEND_EVENTS.map(function (ev) {
+        var artist =
+          ev.artist
+            ? '<p class="mt-1 text-sm font-medium tracking-wide text-body">' + ev.artist + "</p>"
+            : "";
         return (
           '<article class="event-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">' +
           '<div class="aspect-[4/5] overflow-hidden bg-duck/5"><img src="' + ev.image + '" alt="' + ev.alt + '" width="640" height="800" loading="lazy" /></div>' +
           '<div class="p-5"><h3 class="font-display text-xl font-semibold text-ink">' + ev.title + "</h3>" +
+          artist +
           '<p class="mt-1 text-sm font-medium text-duck">' + ev.venue + "</p>" +
           '<p class="mt-1 text-xs text-body/80">' + ev.datetime + "</p></div></article>"
         );
