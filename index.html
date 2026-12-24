@@ -451,7 +451,8 @@
     /* —— Données à mettre à jour chaque semaine —— */
     var WEEKEND_EVENTS = [
       {
-        title: "Spécial Noël avec Niariu",
+        title: "Spécial Noël",
+        artist: "Niariu",
         venue: "Upstairs Lounge",
         datetime: "Jeu. 24 déc. · 20h",
         image: "assets/photos/events/affiche-niariu.jpg",
@@ -560,8 +561,8 @@
       root.innerHTML = WEEKEND_EVENTS.map(function (ev) {
         var artist =
           ev.artist
-            ? '<p class="event-artist mt-1 text-sm font-semibold text-ink">' +
-              ev.artist.replace(/ /g, "&nbsp;") +
+            ? '<p class="event-artist mt-1 text-sm font-medium text-body">avec ' +
+              ev.artist +
               "</p>"
             : "";
         return (
