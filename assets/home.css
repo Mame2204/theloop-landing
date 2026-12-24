@@ -367,6 +367,11 @@ body.home {
   object-fit: cover;
   object-position: center;
 }
+.home .event-artist {
+  font-variant: normal;
+  letter-spacing: 0.02em;
+  word-spacing: 0.12em;
+}
 
 .home .step-num {
   font-family: "Cormorant Garamond", serif;
