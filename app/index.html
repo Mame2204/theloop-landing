@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Télécharger THE LOOP</title>
+  <meta name="theme-color" content="#06343D" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
+  <link rel="stylesheet" href="/assets/home.css" />
+  <style>
+    body {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      background: linear-gradient(165deg, #06343d 0%, #0a6575 100%);
+      color: #d6eaed;
+      text-align: center;
+    }
+    .app-card {
+      width: 100%;
+      max-width: 26rem;
+      padding: 2rem 1.5rem;
+      border-radius: 1.5rem;
+      background: rgba(244, 249, 252, 0.08);
+      border: 1px solid rgba(214, 234, 237, 0.2);
+      backdrop-filter: blur(8px);
+    }
+    .qr {
+      margin: 1.25rem auto 0;
+      padding: 0.75rem;
+      border-radius: 1rem;
+      background: #f4f9fc;
+      display: inline-block;
+    }
+    .qr img { display: block; width: 200px; height: 200px; }
+  </style>
+</head>
+<body class="home">
+  <div id="desktop-fallback" class="app-card" hidden>
+    <div class="logo-ring mx-auto mb-4" style="width:3.25rem;height:3.25rem;">
+      <img src="/assets/logo-mark.svg" alt="" width="28" height="28" />
+    </div>
+    <p class="label-peach mb-3">THE LOOP · CONAKRY</p>
+    <h1 class="font-display text-3xl font-semibold text-[#f4f9fc] mb-2">Téléchargez l'app</h1>
+    <p class="text-sm text-[#d6eaed]/90 mb-6 leading-relaxed">
+      Scannez le QR code ou choisissez votre store.
+    </p>
+    <div class="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
+      <a class="store-badge" href="https://apps.apple.com/fr/app/the-loop/id6804007750" rel="noopener noreferrer">
+        <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/fr-fr?size=250x83" alt="Télécharger sur l'App Store" width="250" height="83" loading="eager" />
+      </a>
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=gn.theloop.app" rel="noopener noreferrer">
+        <img src="https://play.google.com/intl/fr_fr/badges/static/images/badges/fr_badge_web_generic.png" alt="Disponible sur Google Play" width="270" height="80" loading="eager" />
+      </a>
+    </div>
+    <div class="qr" aria-hidden="true">
+      <img
+        src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&amp;data=https%3A%2F%2Fwww.theloop-app.com%2Fapp"
+        alt="QR code vers le téléchargement THE LOOP"
+        width="200"
+        height="200"
+        loading="lazy"
+      />
+    </div>
+    <p class="mt-4 text-xs text-[#d6eaed]/70">theloop-app.com/app</p>
+    <p class="mt-6">
+      <a href="/" class="text-sm font-medium text-[#ffc2a8] underline underline-offset-2">← Retour au site</a>
+    </p>
+  </div>
+  <p id="redirecting" class="text-sm text-[#d6eaed]/80">Redirection vers le store…</p>
+  <script>
+    (function () {
+      var IOS_URL = "https://apps.apple.com/fr/app/the-loop/id6804007750";
+      var ANDROID_URL = "https://play.google.com/store/apps/details?id=gn.theloop.app";
+      var ua = navigator.userAgent || "";
+      var fallback = document.getElementById("desktop-fallback");
+      var redirecting = document.getElementById("redirecting");
+      if (/iPhone|iPad|iPod/i.test(ua)) {
+        location.replace(IOS_URL);
+        return;
+      }
+      if (/Android/i.test(ua)) {
+        location.replace(ANDROID_URL);
+        return;
+      }
+      if (redirecting) redirecting.hidden = true;
+      if (fallback) fallback.hidden = false;
+    })();
+  </script>
+</body>
+</html>
