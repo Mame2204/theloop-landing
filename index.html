@@ -137,7 +137,7 @@
             <span class="mt-2 block italic text-peach">Elles se transmettent.</span>
           </h1>
           <p class="mx-auto mt-5 max-w-xl text-[15px] leading-relaxed text-mist/95 sm:text-lg lg:mx-0">
-            Spots, soirées, parcours et outils : le meilleur de la ville, trié pour vous, dans une seule app.
+            Spots, soirées, parcours et outils : le meilleur de la ville, trié pour vous. Pour les locaux, les visiteurs et la diaspora.
           </p>
           <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
             <a href="/app" class="store-badge" aria-label="Télécharger sur l'App Store">
@@ -149,25 +149,41 @@
           </div>
           <p class="mt-4 text-sm text-mist/75">Téléchargement gratuit · iOS et Android</p>
         </div>
-        <div class="phones-stage reveal" aria-hidden="true">
-          <div class="phone-mock phone-mock--left">
-            <img src="assets/photos/spots-capture.jpg" alt="Écran Spots dans THE LOOP" width="472" height="1024" loading="eager" decoding="async" />
-          </div>
-          <div class="phone-mock phone-mock--center">
-            <img src="assets/photos/accueil-capture.jpg?v=10" alt="Écran d'accueil THE LOOP" width="472" height="1024" loading="eager" decoding="async" />
-          </div>
-          <div class="phone-mock phone-mock--right">
-            <img src="assets/photos/agenda-capture.jpg" alt="Écran Agenda dans THE LOOP" width="472" height="1024" loading="eager" decoding="async" />
-          </div>
+        <div class="hero-phones reveal">
+          <figure class="hero-phone">
+            <div class="phone-mock phone-mock--flat">
+              <img src="assets/photos/spots-capture.jpg" alt="" width="472" height="1024" loading="eager" decoding="async" />
+            </div>
+            <figcaption class="hero-phone-cap">Spots</figcaption>
+          </figure>
+          <figure class="hero-phone hero-phone--main">
+            <div class="phone-mock phone-mock--flat">
+              <img src="assets/photos/accueil-capture.jpg?v=10" alt="" width="472" height="1024" loading="eager" decoding="async" />
+            </div>
+            <figcaption class="hero-phone-cap">Accueil</figcaption>
+          </figure>
+          <figure class="hero-phone">
+            <div class="phone-mock phone-mock--flat">
+              <img src="assets/photos/agenda-capture.jpg" alt="" width="472" height="1024" loading="eager" decoding="async" />
+            </div>
+            <figcaption class="hero-phone-cap">Agenda</figcaption>
+          </figure>
         </div>
+        <p class="mt-4 text-center text-xs text-mist/70 lg:hidden">Aperçu de l'app · Accueil, Spots et Agenda</p>
       </div>
     </section>
 
     <!-- Partenaires -->
-    <section id="partenaires-band" class="border-y border-duck/10 bg-paper py-10 sm:py-12">
+    <section id="partenaires-band" class="partners-section relative overflow-hidden py-12 sm:py-16">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h2 class="mb-8 text-center font-display text-2xl font-semibold text-ink sm:text-3xl">Ils sont sur The Loop</h2>
-        <div class="marquee-wrap">
+        <div class="mx-auto mb-10 max-w-2xl text-center">
+          <p class="label-peach mb-3">Sélection</p>
+          <h2 class="font-display text-2xl font-semibold text-[#f4f9fc] sm:text-4xl">Ils sont sur The Loop</h2>
+          <p class="mt-3 text-sm leading-relaxed text-mist/90 sm:text-base">
+            Une sélection de lieux et d'événements à Conakry — logos officiels, sans retouche.
+          </p>
+        </div>
+        <div class="marquee-wrap partners-marquee">
           <div class="marquee-track" id="partners-marquee"></div>
         </div>
       </div>
@@ -182,7 +198,10 @@
             On a trié. <span class="italic text-duck">À vous de savourer.</span>
           </h2>
           <p class="mt-5 text-[15px] leading-relaxed text-body sm:text-base">
-            The Loop n'est pas un annuaire : chaque lieu et chaque événement est sélectionné. Pensé pour Conakry — et pour la diaspora de passage qui prépare son séjour avant même d'atterrir.
+            The Loop n'est pas un annuaire : chaque lieu et chaque événement est sélectionné. Pensé pour les <strong class="font-medium text-ink">locaux</strong>, les <strong class="font-medium text-ink">visiteurs</strong> et la <strong class="font-medium text-ink">diaspora</strong> qui prépare son séjour avant d'atterrir.
+          </p>
+          <p class="mt-3 text-[15px] leading-relaxed text-body sm:text-base">
+            Avec un compte : favoris, notifications et programme du week-end. Contactez-nous par e-mail ou WhatsApp depuis l'app.
           </p>
           <a href="/app" class="btn-coral mt-8 inline-flex">Télécharger l'app</a>
         </div>
@@ -278,7 +297,7 @@
           <li class="reveal text-center md:text-left">
             <p class="step-num">03</p>
             <h3 class="mt-2 font-display text-2xl font-semibold text-peach">Garde tes favoris</h3>
-            <p class="mt-2 text-sm leading-relaxed text-mist/90">Et recevez chaque jeudi le programme du week-end dans l'app.</p>
+            <p class="mt-2 text-sm leading-relaxed text-mist/90">Créez un compte pour enregistrer vos favoris, activer les notifications push et recevoir chaque jeudi le programme du week-end.</p>
           </li>
         </ol>
       </div>
@@ -305,7 +324,7 @@
           </details>
           <details class="group rounded-2xl border border-duck/10 bg-white p-5 sm:p-6">
             <summary class="flex items-start justify-between gap-3 font-semibold text-ink">Faut-il créer un compte ?<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-3 text-sm leading-relaxed text-body">Non, vous pouvez explorer sans compte. Un compte permet de garder vos favoris et de recevoir les notifications.</p>
+            <p class="mt-3 text-sm leading-relaxed text-body">Non — vous pouvez explorer sans compte. Avec un compte, vous gardez vos favoris, recevez les notifications (push et in-app) et le récap du week-end chaque jeudi.</p>
           </details>
           <details class="group rounded-2xl border border-duck/10 bg-white p-5 sm:p-6">
             <summary class="flex items-start justify-between gap-3 font-semibold text-ink">Comment les lieux sont-ils choisis ?<span class="shrink-0 text-coral">⌄</span></summary>
@@ -313,11 +332,18 @@
           </details>
           <details class="group rounded-2xl border border-duck/10 bg-white p-5 sm:p-6">
             <summary class="flex items-start justify-between gap-3 font-semibold text-ink">Utile pour la diaspora ?<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-3 text-sm leading-relaxed text-body">Oui — idéal pour préparer un séjour à Conakry et garder le fil de la ville entre deux visites.</p>
+            <p class="mt-3 text-sm leading-relaxed text-body">Oui — comme pour les visiteurs et les locaux : préparer un séjour, trouver une sortie le soir même, ou garder le fil de la ville entre deux visites.</p>
           </details>
           <details class="group rounded-2xl border border-duck/10 bg-white p-5 sm:p-6">
             <summary class="flex items-start justify-between gap-3 font-semibold text-ink">Comment proposer un lieu ou un événement ?<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-3 text-sm leading-relaxed text-body">Écrivez-nous via la page <a href="/partenaires" class="font-medium text-duck underline underline-offset-2">Partenaires</a> ou à <a href="mailto:contact@theloop-app.com" class="font-medium text-duck underline underline-offset-2">contact@theloop-app.com</a>.</p>
+            <p class="mt-3 text-sm leading-relaxed text-body">Via la page <a href="/partenaires" class="font-medium text-duck underline underline-offset-2">Partenaires</a>, par e-mail à <a href="mailto:contact@theloop-app.com" class="font-medium text-duck underline underline-offset-2">contact@theloop-app.com</a>, ou depuis l'app (e-mail et WhatsApp).</p>
+          </details>
+          <details class="group rounded-2xl border border-duck/10 bg-white p-5 sm:p-6">
+            <summary class="flex items-start justify-between gap-3 font-semibold text-ink">Comment nous contacter ?<span class="shrink-0 text-coral">⌄</span></summary>
+            <p class="mt-3 text-sm leading-relaxed text-body">
+              Dans l'app ou sur le web : <a href="mailto:contact@theloop-app.com" class="font-medium text-duck underline underline-offset-2">contact@theloop-app.com</a>,
+              <a href="https://wa.me/224626680606" class="font-medium text-duck underline underline-offset-2" rel="noopener noreferrer" target="_blank">WhatsApp +224 626 68 06 06</a>.
+            </p>
           </details>
         </div>
       </div>
@@ -423,23 +449,23 @@
     ];
 
     var PARTNERS = [
-      { name: "Upstairs Lounge", file: "upstairs-lounge.jpg" },
-      { name: "L'Avenue", file: "lavenue.jpg" },
-      { name: "Salma's", file: "salmas.jpg" },
-      { name: "Shape", file: "shape.jpg" },
-      { name: "Ben's", file: "bens.jpg" },
-      { name: "Loura", file: "loura.jpg" },
-      { name: "Le Patio", file: "le-patio.jpg" },
-      { name: "Umiï", file: "umii.jpg" },
-      { name: "Zaza Concept House", file: "zaza-concept-house.jpg" },
-      { name: "Mammamia", file: "mammamia.jpg" },
-      { name: "Acile Coffee and More", file: "acile.jpg" },
-      { name: "Loma", file: "loma.jpg" },
-      { name: "Aquarium", file: "aquarium.jpg" },
-      { name: "Magic Park", file: "magic-park.jpg" },
-      { name: "FESTIBEG", file: "festibeg.jpg" },
-      { name: "Yokam", file: "le-week-end-la-signature.jpg" },
-      { name: "Complexe Jardin d'Eden", file: "jardin-d-eden.jpg" }
+      { name: "Upstairs Lounge", file: "upstairs-lounge.jpg", round: true },
+      { name: "L'Avenue", file: "lavenue.jpg", wide: true },
+      { name: "Salma's", file: "salmas.jpg", round: true },
+      { name: "Shape", file: "shape.jpg", round: true },
+      { name: "Ben's", file: "bens.jpg", round: true },
+      { name: "Loura", file: "loura.jpg", round: true },
+      { name: "Le Patio", file: "le-patio.jpg", wide: true },
+      { name: "Umiï", file: "umii.jpg", wide: true },
+      { name: "Zaza Concept House", file: "zaza-concept-house.jpg", wide: true },
+      { name: "Mammamia", file: "mammamia.jpg", wide: true },
+      { name: "Acile Coffee and More", file: "acile.jpg", wide: true },
+      { name: "Loma", file: "loma.jpg", wide: true },
+      { name: "Aquarium", file: "aquarium.jpg", round: true },
+      { name: "Magic Park", file: "magic-park.jpg", wide: true },
+      { name: "FESTIBEG", file: "festibeg.jpg", wide: true },
+      { name: "Yokam", file: "le-week-end-la-signature.jpg", wide: true },
+      { name: "Jardin d'Eden", file: "jardin-d-eden.jpg", round: true }
     ];
 
     (function renderPartners() {
@@ -447,11 +473,13 @@
       if (!track) return;
       function item(p) {
         var src = "assets/partners/" + p.file;
+        var cls = "partner-logo" + (p.round ? " is-round" : "") + (p.wide ? " is-wide" : "");
         return (
-          '<span class="partner-logo">' +
+          '<span class="' + cls + '">' +
           '<img src="' + src + '" alt="' + p.name.replace(/"/g, "&quot;") + '" loading="lazy" ' +
-          'onerror="this.style.display=\'none\';this.nextElementSibling.hidden=false">' +
-          '<span class="partner-fallback" hidden>' + p.name + "</span></span>"
+          'onerror="this.hidden=true;this.nextElementSibling.hidden=false">' +
+          '<span class="partner-fallback" hidden>' + p.name + "</span>" +
+          '<span class="partner-name">' + p.name + "</span></span>"
         );
       }
       var html = PARTNERS.map(item).join("");
