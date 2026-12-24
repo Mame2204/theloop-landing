@@ -6,6 +6,7 @@ const ANDROID_STORE =
 
 function isIOS(ua) {
   if (/iPhone|iPad|iPod/i.test(ua)) return true;
+  if (/(CriOS|FxiOS|EdgiOS)/i.test(ua)) return true;
   if (/Macintosh/i.test(ua) && /Mobile/i.test(ua)) return true;
   return false;
 }

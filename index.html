@@ -107,7 +107,7 @@
         <a href="#partenaires-band" class="transition hover:text-duck">Partenaires</a>
         <a href="#faq" class="transition hover:text-duck">FAQ</a>
       </nav>
-      <a href="/app" class="btn-coral hidden px-5 md:inline-flex">Télécharger l'app</a>
+      <a href="https://apps.apple.com/app/id6804007750" class="btn-coral hidden px-5 md:inline-flex" data-smart-download rel="noopener noreferrer">Télécharger l'app</a>
       <button id="menu-toggle" type="button" class="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-duck/15 bg-white text-ink md:hidden" aria-controls="mobile-panel" aria-expanded="false" aria-label="Ouvrir le menu">
         <svg class="menu-icon-open" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
         <svg class="menu-icon-close hidden" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -118,7 +118,7 @@
         <a href="#concept" class="mobile-link rounded-xl px-4 py-3.5 text-base font-medium text-ink hover:bg-duck/5">Le concept</a>
         <a href="#partenaires-band" class="mobile-link rounded-xl px-4 py-3.5 text-base font-medium text-ink hover:bg-duck/5">Partenaires</a>
         <a href="#faq" class="mobile-link rounded-xl px-4 py-3.5 text-base font-medium text-ink hover:bg-duck/5">FAQ</a>
-        <a href="/app" class="mobile-link btn-coral mt-2 w-full">Télécharger l'app</a>
+        <a href="https://apps.apple.com/app/id6804007750" class="mobile-link btn-coral mt-2 w-full" data-smart-download rel="noopener noreferrer">Télécharger l'app</a>
       </nav>
     </div>
   </header>
@@ -146,10 +146,10 @@
             Spots, soirées, parcours et outils : le meilleur de la ville, trié pour toi. Pour les locaux, les visiteurs et la diaspora.
           </p>
           <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
-            <a href="https://apps.apple.com/app/id6804007750" class="store-badge" rel="noopener noreferrer" aria-label="Télécharger sur l'App Store">
+            <a href="https://apps.apple.com/app/id6804007750" class="store-badge" data-store="ios" rel="noopener noreferrer" aria-label="Télécharger sur l'App Store">
               <img src="assets/badges/app-store-fr-white.svg" alt="" width="250" height="83" loading="eager" decoding="async" />
             </a>
-            <a href="https://play.google.com/store/apps/details?id=gn.theloop.app" class="store-badge" rel="noopener noreferrer" aria-label="Disponible sur Google Play">
+            <a href="https://play.google.com/store/apps/details?id=gn.theloop.app" class="store-badge" data-store="android" rel="noopener noreferrer" aria-label="Disponible sur Google Play">
               <img src="assets/badges/google-play-fr.png" alt="" width="270" height="80" loading="eager" decoding="async" />
             </a>
           </div>
@@ -209,7 +209,7 @@
           <p class="mt-3 text-[15px] leading-relaxed text-body sm:text-base">
             Avec un compte, tu profites de tout&nbsp;: favoris, alertes et notifications push, le programme du week-end chaque jeudi, et les nouveautés au fil de la saison.
           </p>
-          <a href="/app" class="btn-coral mt-8 inline-flex">Télécharger l'app</a>
+          <a href="https://apps.apple.com/app/id6804007750" class="btn-coral mt-8 inline-flex" data-smart-download rel="noopener noreferrer">Télécharger l'app</a>
         </div>
         <div class="reveal grid gap-4 sm:grid-cols-[1.2fr_0.8fr] sm:items-center">
           <div class="concept-photo relative aspect-[4/5] overflow-hidden rounded-2xl shadow-lg">
@@ -279,7 +279,7 @@
             <p class="label-peach mb-2">Agenda</p>
             <h2 class="font-display text-3xl font-semibold text-ink sm:text-4xl">Ce week-end à Conakry</h2>
           </div>
-          <a href="/app" class="btn-ghost-light border-duck/25 !text-ink hover:!bg-duck/5">Tout le programme dans l'app</a>
+          <a href="https://apps.apple.com/app/id6804007750" class="btn-ghost-light border-duck/25 !text-ink hover:!bg-duck/5" data-smart-download rel="noopener noreferrer">Tout le programme dans l'app</a>
         </div>
         <div id="weekend-events" class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"></div>
       </div>
@@ -382,10 +382,10 @@
           Conakry, <span class="italic text-peach">dans ta poche.</span>
         </h2>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <a href="https://apps.apple.com/app/id6804007750" class="store-badge" rel="noopener noreferrer">
+          <a href="https://apps.apple.com/app/id6804007750" class="store-badge" data-store="ios" rel="noopener noreferrer">
             <img src="assets/badges/app-store-fr-white.svg" alt="Télécharger sur l'App Store" width="250" height="83" loading="lazy" decoding="async" />
           </a>
-          <a href="https://play.google.com/store/apps/details?id=gn.theloop.app" class="store-badge" rel="noopener noreferrer">
+          <a href="https://play.google.com/store/apps/details?id=gn.theloop.app" class="store-badge" data-store="android" rel="noopener noreferrer">
             <img src="assets/badges/google-play-fr.png" alt="Disponible sur Google Play" width="270" height="80" loading="lazy" decoding="async" />
           </a>
         </div>
@@ -422,12 +422,31 @@
 
   <script>
     var SITE_URLS = {
-      ios: "https://apps.apple.com/fr/app/the-loop/id6804007750",
+      ios: "https://apps.apple.com/app/id6804007750",
       android: "https://play.google.com/store/apps/details?id=gn.theloop.app",
       instagram: "https://www.instagram.com/app.theloop",
       facebook: "https://www.facebook.com/profile.php?id=61591989595845",
       tiktok: "https://www.tiktok.com/@the.loop.app3"
     };
+
+    (function bindStoreLinks() {
+      document.querySelectorAll("[data-store]").forEach(function (a) {
+        var store = a.getAttribute("data-store");
+        if (store === "ios") a.setAttribute("href", SITE_URLS.ios);
+        if (store === "android") a.setAttribute("href", SITE_URLS.android);
+      });
+      var ua = navigator.userAgent || "";
+      var isIOS =
+        /iPhone|iPad|iPod/i.test(ua) ||
+        /(CriOS|FxiOS|EdgiOS)/i.test(ua) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      var isAndroid = /Android/i.test(ua);
+      var target = isIOS ? SITE_URLS.ios : isAndroid ? SITE_URLS.android : "";
+      if (!target) return;
+      document.querySelectorAll("[data-smart-download]").forEach(function (a) {
+        a.setAttribute("href", target);
+      });
+    })();
 
     /* —— Données à mettre à jour chaque semaine —— */
     var WEEKEND_EVENTS = [
