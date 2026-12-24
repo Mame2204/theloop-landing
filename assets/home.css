@@ -309,9 +309,8 @@ body.home {
   object-fit: cover;
 }
 .home .event-card img {
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
-  background: #f4f9fc;
 }
 
 .home .step-num {
