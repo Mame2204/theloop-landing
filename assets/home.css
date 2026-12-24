@@ -266,6 +266,24 @@ body.home {
   max-width: 4.25rem;
   border-radius: 50%;
 }
+.home .partner-logo-clip {
+  display: block;
+  width: 4.25rem;
+  height: 4.25rem;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+}
+.home .partner-logo.is-crop .partner-logo-clip img {
+  width: 118%;
+  height: 118%;
+  max-width: none;
+  max-height: none;
+  margin: -9%;
+  border-radius: 0;
+  object-fit: cover;
+  mix-blend-mode: normal;
+}
 .home .partner-logo.is-wide img {
   max-height: 3.25rem;
   max-width: 9rem;

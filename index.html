@@ -237,7 +237,7 @@
           </article>
           <article class="feature-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">
             <div class="aspect-[5/4] overflow-hidden">
-              <img src="assets/photos/singulier-kora.jpg" alt="Musique live et agenda à Conakry" width="800" height="640" loading="lazy" decoding="async" />
+              <img src="assets/photos/conakry-night.jpg" alt="Soirée et agenda à Conakry" width="800" height="640" loading="lazy" decoding="async" />
             </div>
             <div class="p-6">
               <h3 class="font-display text-2xl font-semibold text-ink">Agenda</h3>
@@ -460,9 +460,9 @@
       { name: "Upstairs Lounge", file: "upstairs-lounge.jpg", round: true },
       { name: "L'Avenue", file: "lavenue.jpg", wide: true },
       { name: "Salma's", file: "salmas.jpg", round: true },
-      { name: "Shape", file: "shape.jpg", round: true },
-      { name: "Ben's", file: "bens.jpg", round: true },
-      { name: "Loura", file: "loura.jpg", round: true },
+      { name: "Shape", file: "shape.jpg", round: true, crop: true },
+      { name: "Ben's", file: "bens.jpg", round: true, crop: true },
+      { name: "Loura", file: "loura.jpg", round: true, crop: true },
       { name: "Le Patio", file: "le-patio.jpg", wide: true },
       { name: "Umiï", file: "umii.jpg", wide: true },
       { name: "Zaza Concept House", file: "zaza-concept-house.jpg", wide: true },
@@ -510,11 +510,17 @@
       if (!track) return;
       function item(p) {
         var src = "assets/partners/" + p.file;
-        var cls = "partner-logo" + (p.round ? " is-round" : "") + (p.wide ? " is-wide" : "");
+        var cls = "partner-logo" + (p.round ? " is-round" : "") + (p.wide ? " is-wide" : "") + (p.crop ? " is-crop" : "");
+        var alt = p.name.replace(/"/g, "&quot;");
+        var err = 'onerror="this.hidden=true;var f=this.closest(&quot;.partner-logo&quot;).querySelector(&quot;.partner-fallback&quot;);if(f)f.hidden=false"';
+        var img =
+          '<img src="' + src + '" alt="' + alt + '" loading="lazy" ' + err + ">";
+        if (p.crop) {
+          img = '<span class="partner-logo-clip">' + img + "</span>";
+        }
         return (
           '<span class="' + cls + '">' +
-          '<img src="' + src + '" alt="' + p.name.replace(/"/g, "&quot;") + '" loading="lazy" ' +
-          'onerror="this.hidden=true;this.nextElementSibling.hidden=false">' +
+          img +
           '<span class="partner-fallback" hidden>' + p.name + "</span>" +
           '<span class="partner-name">' + p.name + "</span></span>"
         );
