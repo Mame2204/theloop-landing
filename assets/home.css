@@ -308,6 +308,9 @@ body.home {
   height: 100%;
   object-fit: cover;
 }
+.home .event-card img {
+  object-position: top center;
+}
 
 .home .step-num {
   font-family: "Cormorant Garamond", serif;
