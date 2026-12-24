@@ -102,13 +102,28 @@ body.home {
   box-shadow: 0 4px 24px rgba(4, 38, 44, 0.06);
 }
 
+.home .store-badge {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  width: 132px;
+}
 .home .store-badge img {
   display: block;
   height: 44px;
-  width: auto;
+  width: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
 }
 @media (min-width: 640px) {
-  .home .store-badge img { height: 48px; }
+  .home .store-badge,
+  .home .store-badge img {
+    height: 48px;
+    width: 142px;
+  }
 }
 
 .home .hero-collage {
@@ -243,12 +258,13 @@ body.home {
   max-height: 3.75rem;
   max-width: 7.5rem;
   object-fit: contain;
-  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.22));
+  filter: drop-shadow(0 6px 14px rgba(4, 38, 44, 0.35));
 }
 .home .partner-logo.is-round img {
   max-height: 4.25rem;
   max-width: 4.25rem;
-  border-radius: 50%;
+  border-radius: 0;
+  filter: none;
 }
 .home .partner-logo.is-wide img {
   max-height: 3.25rem;
@@ -351,6 +367,57 @@ body.home {
 
 .home details summary { list-style: none; cursor: pointer; }
 .home details summary::-webkit-details-marker { display: none; }
+
+.home .faq-grid {
+  display: grid;
+  gap: 0.5rem;
+}
+@media (min-width: 768px) {
+  .home .faq-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem 0.65rem;
+  }
+}
+.home .faq-item {
+  padding: 0.65rem 0.85rem;
+}
+.home .faq-item summary {
+  font-size: 0.875rem;
+  line-height: 1.35;
+}
+.home .faq-item p {
+  margin-top: 0.5rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.home .social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.home .social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 9999px;
+  color: #0a6575;
+  background: rgba(10, 101, 117, 0.08);
+  transition: color 0.2s, background 0.2s, transform 0.2s;
+}
+.home .social-link:hover {
+  color: #f26b3a;
+  background: rgba(242, 107, 58, 0.12);
+  transform: translateY(-1px);
+}
+.home .social-link svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
 
 .home #concept,
 .home #partenaires-band,

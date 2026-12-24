@@ -78,7 +78,9 @@
       {
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "L'app est-elle gratuite ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, gratuit sur iOS et Android. Un compte optionnel ajoute favoris, notifications et programme du week-end." } }
+          { "@type": "Question", "name": "L'app est-elle gratuite ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, THE LOOP est gratuite sur iOS et Android." } },
+          { "@type": "Question", "name": "Faut-il un compte ?", "acceptedAnswer": { "@type": "Answer", "text": "Non pour explorer. Un compte ajoute favoris, notifications et programme du week-end le jeudi." } },
+          { "@type": "Question", "name": "Pour qui est The Loop ?", "acceptedAnswer": { "@type": "Answer", "text": "Locaux, visiteurs et diaspora à Conakry." } }
         ]
       }
     ]
@@ -140,10 +142,10 @@
           </p>
           <div class="mt-8 flex flex-col items-center gap-4 sm:flex-row sm:justify-center lg:justify-start">
             <a href="/app" class="store-badge" aria-label="Télécharger sur l'App Store">
-              <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/fr-fr?size=250x83" alt="" width="250" height="83" loading="eager" />
+              <img src="assets/badges/app-store-fr-white.svg" alt="" width="250" height="83" loading="eager" decoding="async" />
             </a>
             <a href="/app" class="store-badge" aria-label="Disponible sur Google Play">
-              <img src="https://play.google.com/intl/fr_fr/badges/static/images/badges/fr_badge_web_generic.png" alt="" width="270" height="80" loading="eager" />
+              <img src="assets/badges/google-play-fr.png" alt="" width="270" height="80" loading="eager" decoding="async" />
             </a>
           </div>
           <p class="mt-4 text-sm text-mist/75">Téléchargement gratuit · iOS et Android</p>
@@ -206,7 +208,7 @@
         </div>
         <div class="reveal grid gap-4 sm:grid-cols-[1.2fr_0.8fr] sm:items-center">
           <div class="concept-photo aspect-[4/5] overflow-hidden rounded-2xl shadow-lg">
-            <img src="assets/photos/feat-rooftop-soir.jpg" alt="Rooftop à Conakry" width="800" height="1000" loading="lazy" decoding="async" />
+            <img src="assets/photos/conakry-lounge.jpg" alt="Ambiance lounge à Conakry" width="800" height="1000" loading="lazy" decoding="async" />
           </div>
           <div class="phone-mock relative mx-auto w-[min(100%,200px)] rotate-3 sm:mx-0">
             <img src="assets/photos/spot-fiche-salmas.jpg" alt="Fiche Salma's Diner dans l'application THE LOOP" width="472" height="1024" loading="lazy" decoding="async" />
@@ -225,7 +227,7 @@
         <div class="feature-scroll">
           <article class="feature-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">
             <div class="aspect-[5/4] overflow-hidden">
-              <img src="assets/photos/feat-table-guinee.jpg" alt="" width="800" height="640" loading="lazy" />
+              <img src="assets/photos/conakry-table.jpg" alt="Table et restauration à Conakry" width="800" height="640" loading="lazy" decoding="async" />
             </div>
             <div class="p-6">
               <h3 class="font-display text-2xl font-semibold text-ink">Spots</h3>
@@ -234,7 +236,7 @@
           </article>
           <article class="feature-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">
             <div class="aspect-[5/4] overflow-hidden">
-              <img src="assets/photos/agenda-live.jpg" alt="" width="800" height="640" loading="lazy" />
+              <img src="assets/photos/singulier-kora.jpg" alt="Musique live et agenda à Conakry" width="800" height="640" loading="lazy" decoding="async" />
             </div>
             <div class="p-6">
               <h3 class="font-display text-2xl font-semibold text-ink">Agenda</h3>
@@ -243,7 +245,7 @@
           </article>
           <article class="feature-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">
             <div class="aspect-[5/4] overflow-hidden">
-              <img src="assets/photos/sortie-atlantique.jpg" alt="" width="800" height="640" loading="lazy" />
+              <img src="assets/photos/conakry-corniche.jpg" alt="Sortie sur la corniche à Conakry" width="800" height="640" loading="lazy" decoding="async" />
             </div>
             <div class="p-6">
               <h3 class="font-display text-2xl font-semibold text-ink">Parcours</h3>
@@ -252,7 +254,7 @@
           </article>
           <article class="feature-card reveal overflow-hidden rounded-2xl border border-duck/10 bg-white shadow-sm">
             <div class="aspect-[5/4] overflow-hidden">
-              <img src="assets/photos/hero-conakry-soleil.jpg" alt="" width="800" height="640" loading="lazy" />
+              <img src="assets/photos/conakry-outils.jpg" alt="Services et vie quotidienne à Conakry" width="800" height="640" loading="lazy" decoding="async" />
             </div>
             <div class="p-6">
               <h3 class="font-display text-2xl font-semibold text-ink">Outils</h3>
@@ -282,21 +284,26 @@
       <div class="inner-veil" aria-hidden="true"></div>
       <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 class="mb-12 text-center font-display text-3xl font-semibold text-[#f4f9fc] sm:text-4xl">Comment ça marche</h2>
-        <ol class="grid gap-10 md:grid-cols-3 md:gap-8">
-          <li class="reveal text-center md:text-left">
+        <ol class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+          <li class="reveal text-center sm:text-left">
             <p class="step-num">01</p>
-            <h3 class="mt-2 font-display text-2xl font-semibold text-peach">Explore les spots</h3>
+            <h3 class="mt-2 font-display text-xl font-semibold text-peach sm:text-2xl">Explore les spots</h3>
             <p class="mt-2 text-sm leading-relaxed text-mist/90">Parcourez la sélection : adresses testées, décrites et mises à jour.</p>
           </li>
-          <li class="reveal text-center md:text-left">
+          <li class="reveal text-center sm:text-left">
             <p class="step-num">02</p>
-            <h3 class="mt-2 font-display text-2xl font-semibold text-peach">Consulte l'agenda</h3>
+            <h3 class="mt-2 font-display text-xl font-semibold text-peach sm:text-2xl">Consulte l'agenda</h3>
             <p class="mt-2 text-sm leading-relaxed text-mist/90">Soirées, culture, sorties : retrouvez ce qui se passe, au fil des dates.</p>
           </li>
-          <li class="reveal text-center md:text-left">
+          <li class="reveal text-center sm:text-left">
             <p class="step-num">03</p>
-            <h3 class="mt-2 font-display text-2xl font-semibold text-peach">Garde tes favoris</h3>
-            <p class="mt-2 text-sm leading-relaxed text-mist/90">Créez un compte pour vos favoris, les notifications, le récap du jeudi et une expérience qui vous suit dans le temps.</p>
+            <h3 class="mt-2 font-display text-xl font-semibold text-peach sm:text-2xl">Suis un parcours</h3>
+            <p class="mt-2 text-sm leading-relaxed text-mist/90">Enchaînez plusieurs adresses ou moments : une soirée ou un week-end déjà organisés.</p>
+          </li>
+          <li class="reveal text-center sm:text-left">
+            <p class="step-num">04</p>
+            <h3 class="mt-2 font-display text-xl font-semibold text-peach sm:text-2xl">Favoris &amp; compte</h3>
+            <p class="mt-2 text-sm leading-relaxed text-mist/90">Enregistrez spots et événements, activez les alertes et recevez le programme du jeudi.</p>
           </li>
         </ol>
       </div>
@@ -314,20 +321,40 @@
 
     <!-- FAQ -->
     <section id="faq" class="bg-paper py-10 sm:py-12">
-      <div class="mx-auto max-w-2xl px-4 sm:px-6">
-        <h2 class="mb-6 text-center font-display text-2xl font-semibold text-ink sm:text-3xl">Questions fréquentes</h2>
-        <div class="space-y-2">
-          <details class="group rounded-xl border border-duck/10 bg-white p-4 sm:p-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-3 text-[15px] font-semibold text-ink">L'app est-elle gratuite ? Faut-il un compte ?<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-2.5 text-sm leading-relaxed text-body">Oui, c'est gratuit sur iOS et Android. Sans compte, vous explorez déjà spots et agenda. Avec un compte&nbsp;: favoris, notifications push, programme du week-end le jeudi, et le suivi des sorties qui vous intéressent.</p>
+      <div class="mx-auto max-w-4xl px-4 sm:px-6">
+        <h2 class="mb-5 text-center font-display text-2xl font-semibold text-ink sm:text-3xl">Questions fréquentes</h2>
+        <div class="faq-grid">
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">L'app est-elle gratuite ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Oui, THE LOOP est gratuite sur iOS et Android. Aucun abonnement pour explorer la ville.</p>
           </details>
-          <details class="group rounded-xl border border-duck/10 bg-white p-4 sm:p-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-3 text-[15px] font-semibold text-ink">Pour qui est The Loop ?<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-2.5 text-sm leading-relaxed text-body">Pour les locaux, les visiteurs et la diaspora — préparer un séjour ou choisir une sortie sur le moment.</p>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Faut-il un compte ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Non pour découvrir spots et agenda. Avec un compte&nbsp;: favoris, notifications push et programme du week-end chaque jeudi.</p>
           </details>
-          <details class="group rounded-xl border border-duck/10 bg-white p-4 sm:p-5">
-            <summary class="flex cursor-pointer items-center justify-between gap-3 text-[15px] font-semibold text-ink">Proposer un lieu ou un événement<span class="shrink-0 text-coral">⌄</span></summary>
-            <p class="mt-2.5 text-sm leading-relaxed text-body">Pour être référencé dans l'app&nbsp;: <a href="/partenaires" class="font-medium text-duck underline underline-offset-2">Partenaires</a>, <a href="mailto:contact@theloop-app.com" class="font-medium text-duck underline underline-offset-2">contact@theloop-app.com</a>, ou contact depuis l'application.</p>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Pour qui est The Loop ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Locaux, visiteurs et diaspora&nbsp;: préparer un séjour depuis l'étranger ou choisir une sortie sur le moment à Conakry.</p>
+          </details>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Comment les lieux sont-ils choisis ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Sélection éditoriale&nbsp;: qualité, expérience terrain et mise à jour régulière. Ce n'est pas un annuaire ouvert à tous.</p>
+          </details>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Réservations ou billets dans l'app ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Non&nbsp;: THE LOOP oriente et informe. Pour réserver ou acheter, vous passez par le lieu ou l'organisateur (liens ou contacts indiqués quand c'est disponible).</p>
+          </details>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Notifications et week-end<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Avec un compte, activez les alertes pour ne pas rater un événement. Chaque jeudi, un récap du week-end à Conakry vous est proposé.</p>
+          </details>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Utilisation depuis l'étranger ?<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Oui&nbsp;: explorez l'app avant d'arriver, enregistrez des favoris et suivez l'agenda pour planifier votre séjour.</p>
+          </details>
+          <details class="faq-item group rounded-xl border border-duck/10 bg-white">
+            <summary class="flex items-center justify-between gap-2 font-semibold text-ink">Proposer un lieu ou un événement<span class="shrink-0 text-coral text-xs">⌄</span></summary>
+            <p class="text-body">Consultez nos <a href="/partenaires" class="font-medium text-duck underline underline-offset-2">conditions partenaires</a>, écrivez à <a href="mailto:contact@theloop-app.com" class="font-medium text-duck underline underline-offset-2">contact@theloop-app.com</a> ou utilisez le contact dans l'application.</p>
           </details>
         </div>
       </div>
@@ -350,10 +377,10 @@
         </h2>
         <div class="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="/app" class="store-badge">
-            <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/white/fr-fr?size=250x83" alt="Télécharger sur l'App Store" width="250" height="83" loading="lazy" />
+            <img src="assets/badges/app-store-fr-white.svg" alt="Télécharger sur l'App Store" width="250" height="83" loading="lazy" decoding="async" />
           </a>
           <a href="/app" class="store-badge">
-            <img src="https://play.google.com/intl/fr_fr/badges/static/images/badges/fr_badge_web_generic.png" alt="Disponible sur Google Play" width="270" height="80" loading="lazy" />
+            <img src="assets/badges/google-play-fr.png" alt="Disponible sur Google Play" width="270" height="80" loading="lazy" decoding="async" />
           </a>
         </div>
       </div>
@@ -374,11 +401,7 @@
         <span class="text-duck/20" aria-hidden="true">·</span>
         <a href="tel:+224626680606" class="hover:text-duck">+224 626 68 06 06</a>
       </div>
-      <div class="mb-6 flex justify-center gap-5">
-        <a href="https://www.instagram.com/app.theloop" class="font-medium text-duck hover:text-coral" rel="noopener noreferrer" target="_blank">Instagram</a>
-        <a href="https://www.facebook.com/profile.php?id=61591989595845" class="font-medium text-duck hover:text-coral" rel="noopener noreferrer" target="_blank">Facebook</a>
-        <a href="https://www.tiktok.com/@the.loop.app3" class="font-medium text-duck hover:text-coral" rel="noopener noreferrer" target="_blank">TikTok</a>
-      </div>
+      <div class="social-links mb-6" id="social-links" aria-label="Réseaux sociaux"></div>
       <nav class="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-[12px] text-body/90" aria-label="Documents légaux">
         <a href="/mentions" class="hover:text-duck">Mentions</a><span class="text-duck/15">·</span>
         <a href="/privacy" class="hover:text-duck">Confidentialité</a><span class="text-duck/15">·</span>
@@ -451,6 +474,35 @@
       { name: "Yokam", file: "le-week-end-la-signature.jpg", wide: true },
       { name: "Jardin d'Eden", file: "jardin-d-eden.jpg", round: true }
     ];
+
+    (function renderSocialLinks() {
+      var root = document.getElementById("social-links");
+      if (!root) return;
+      var items = [
+        {
+          href: SITE_URLS.instagram,
+          label: "Instagram",
+          icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.9A3.85 3.85 0 0 0 3.9 7.75v8.5a3.85 3.85 0 0 0 3.85 3.85h8.5a3.85 3.85 0 0 0 3.85-3.85v-8.5a3.85 3.85 0 0 0-3.85-3.85h-8.5ZM12 7.02a4.98 4.98 0 1 1 0 9.96 4.98 4.98 0 0 1 0-9.96Zm0 1.85a3.13 3.13 0 1 0 0 6.26 3.13 3.13 0 0 0 0-6.26Zm5.2-3.22a1.16 1.16 0 1 1 0 2.32 1.16 1.16 0 0 1 0-2.32Z"/></svg>'
+        },
+        {
+          href: SITE_URLS.facebook,
+          label: "Facebook",
+          icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1H13.5V9.1c0-.9.25-1.5 1.55-1.5h1.65V4.9c-.28-.04-1.25-.12-2.38-.12-2.36 0-3.97 1.44-3.97 4.1V10.9H8v3.1h2.35V22h3.15Z"/></svg>'
+        },
+        {
+          href: SITE_URLS.tiktok,
+          label: "TikTok",
+          icon: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82c.92.65 2.03 1.03 3.22 1.07V9.3c-1.17-.04-2.3-.39-3.27-1.01v7.18a5.35 5.35 0 1 1-5.47-5.34v2.75a2.35 2.35 0 1 0 1.68 2.25V2h2.82c.05 1.33.95 2.46 2.22 2.82Z"/></svg>'
+        }
+      ];
+      root.innerHTML = items.map(function (item) {
+        return (
+          '<a class="social-link" href="' + item.href + '" rel="noopener noreferrer" target="_blank" aria-label="' + item.label + '">' +
+          item.icon +
+          "</a>"
+        );
+      }).join("");
+    })();
 
     (function renderPartners() {
       var track = document.getElementById("partners-marquee");
