@@ -420,24 +420,48 @@ body.home {
 .home .faq-grid {
   display: grid;
   gap: 0.5rem;
+  align-items: start;
 }
 @media (min-width: 768px) {
   .home .faq-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.5rem 0.65rem;
+    gap: 0.65rem;
+    align-items: start;
   }
 }
 .home .faq-item {
-  padding: 0.65rem 0.85rem;
+  align-self: start;
+  height: auto;
+  padding: 0.75rem 0.9rem;
+  overflow: visible;
 }
 .home .faq-item summary {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
   font-size: 0.875rem;
   line-height: 1.35;
+  list-style: none;
 }
-.home .faq-item p {
-  margin-top: 0.5rem;
+.home .faq-item summary .faq-chevron {
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+.home .faq-item[open] summary .faq-chevron {
+  transform: rotate(180deg);
+}
+.home .faq-answer {
+  display: block;
+  padding-top: 0.5rem;
+}
+.home .faq-answer p {
+  margin: 0;
   font-size: 0.8125rem;
-  line-height: 1.5;
+  line-height: 1.55;
+  color: var(--body);
 }
 
 .home .social-links {
